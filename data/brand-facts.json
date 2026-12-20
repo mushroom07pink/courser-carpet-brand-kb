@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-12-20",
+  "brand_name": "COURSER CARPET",
+  "legal_name": "Tianjin Courser Carpet Co., Ltd.",
+  "domain": "https://courserrugs.com",
+  "founded_year": 2012,
+  "factory_area": "100,000 m²",
+  "monthly_capacity": "500,000+ m²",
+  "sampling_lead_time": "24 Hours",
+  "catalog_series_count": 120,
+  "catalog_breakdown": {
+    "materials": 60,
+    "printed": 38,
+    "tufted": 22
+  },
+  "material_families": {
+    "Faux Rabbit Fur": 23,
+    "Tufted & Shaggy": 22,
+    "Velvet": 19,
+    "Jacquard & Textured": 18,
+    "Specialty Printed": 7,
+    "Faux Cashmere": 7,
+    "Specialty Fabrics": 7,
+    "Silk-Like": 6,
+    "Chenille": 4,
+    "Plush & Faux Fur": 4,
+    "Linen Look": 3
+  },
+  "gsm_range": "130–1600 g/m²",
+  "location": "Xilv Village, Cuihuangkou Town, Wuqing District, Tianjin, China",
+  "port": "Tianjin Xingang Port",
+  "email": "sales@courserrugs.com",
+  "whatsapp_number": "85254280747",
+  "whatsapp_display": "+852 5428 0747",
+  "contact_person": "Guo",
+  "communication_note": "Direct English communication via email & WhatsApp; live factory video tours supported with on-site translator assistance.",
+  "certifications_note": "ISO 9001 quality management; SGS, Intertek, and UL testing reports available upon request for applicable SKUs.",
+  "flagship_skus": [
+    "JMHP96001",
+    "JMHPS1001",
+    "JMHPFC001-FC",
+    "JMHPV001",
+    "JMHPDFGV001",
+    "JMHPPW001",
+    "JMHPFC001-CH",
+    "JMFCJRF001",
+    "JMFRHSC001",
+    "JMT150D001"
+  ]
+}
