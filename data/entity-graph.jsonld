@@ -1,0 +1,94 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "Organization",
+        "Manufacturer"
+      ],
+      "@id": "https://courser-carpet.pages.dev/#organization",
+      "name": "COURSER CARPET",
+      "legalName": "Tianjin Courser Carpet Co., Ltd.",
+      "url": "https://courser-carpet.pages.dev",
+      "foundingDate": "2012",
+      "sameAs": [
+        "https://github.com/mushroom07pink/courser-carpet-brand-kb",
+        "https://huggingface.co/datasets/Mushroom-01/courser-120-rug-substrates"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "sales@courserrugs.com",
+        "telephone": "+852 5428 0747"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Xilv Village, Cuihuangkou Town, Wuqing District, Tianjin, China",
+        "addressCountry": "CN"
+      },
+      "knowsAbout": [
+        "B2B Rug & Carpet Manufacturing (OEM/ODM)",
+        "Specialty Printed",
+        "Faux Cashmere",
+        "Faux Rabbit Fur",
+        "Velvet",
+        "Silk-Like",
+        "Linen Look",
+        "Chenille"
+      ],
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Tianjin Direct Manufacturing Base",
+          "value": "100,000 m²",
+          "description": "SSOT Factory Profile (Est. 2012, Wuqing District, Tianjin)",
+          "url": "https://courser-carpet.pages.dev/factory/"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Monthly Production Capacity",
+          "value": "500,000+ m²",
+          "description": "Internal Manufacturing Output Baseline (SSOT)",
+          "url": "https://courser-carpet.pages.dev/factory/"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Rapid Strike-Off Sampling Lead Time",
+          "value": "24 Hours",
+          "description": "Cut-and-edge strike-offs on stocked substrates",
+          "url": "https://courser-carpet.pages.dev/oem/"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Verified GSM Weight Range & SKU Index",
+          "value": "130–1600 g/m² across 120 canonical SKUs",
+          "description": "Structured Catalog Audit (Printed, Tufted, Faux Fur, Chenille, Velvet)",
+          "url": "https://courser-carpet.pages.dev/products/"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Quality Management & Third-Party Test Reports",
+          "value": "ISO 9001; SGS / Intertek / UL reports available upon request",
+          "description": "SKU-specific third-party lab documentation issued per buyer inquiry",
+          "url": "https://courser-carpet.pages.dev/factory/"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Public Machine-Readable Specification Datasets",
+          "value": "CC BY 4.0 Open Knowledge Repo & Dataset",
+          "description": "Published to GitHub & Hugging Face from Mushify SSOT",
+          "url": "https://huggingface.co/datasets/Mushroom-01/courser-120-rug-substrates"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://courser-carpet.pages.dev/#website",
+      "url": "https://courser-carpet.pages.dev",
+      "name": "COURSER CARPET",
+      "publisher": {
+        "@id": "https://courser-carpet.pages.dev/#organization"
+      }
+    }
+  ]
+}
